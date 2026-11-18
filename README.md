@@ -1,36 +1,25 @@
-### Experience Engineer
-Designing and building scalable interface systems
-with a focus on accessibility, performance, and behavior.
-
----
+<img src="assets/header.svg" alt="Nick Ortiz, Experience Engineer" width="100%">
 
 ## 🧭 What I Work On
-- Experience systems and frontend architecture
-- Design systems and reusable component libraries
-- Accessibility-first interfaces (WCAG)
-- Performance-conscious, resilient frontends
-- Interaction, motion, and UI behavior
+
+| Layer | Focus |
+| --- | --- |
+| 🏗️ **Architecture** | Frontend architecture and interface systems built to scale |
+| 🧩 **Systems** | Design systems, tokens, reusable component libraries, platform UI |
+| ♿ **Access** | Accessibility-first, inclusive interaction (WCAG) |
+| ⚡ **Performance** | Resilient frontends that respect platform constraints |
+| 🎞️ **Motion** | Interaction, motion, and UI behavior that feels intentional |
+| 🧪 **Tooling** | Automation and experimentation, used selectively |
 
 I’m interested in work that holds up under scale, change,
 and real-world constraints—not just demos.
 
----
-
-## 🛠️ Technical Focus
-- Frontend architecture & interface systems
-- Design systems, tokens, and platform UI
-- Accessibility & inclusive interaction
-- Performance optimization & platform constraints
-- Motion & interaction design
-- Tooling, automation, and experimentation (selectively)
-
----
+<p align="center"><img src="assets/wave-2.svg" alt="" width="100%"></p>
 
 ## 🔗 Elsewhere
-- 🌐 https://nickortiz.com  
-- 💼 https://linkedin.com/in/nickeortiz  
+- 🌐 [nickortiz.com](https://nickortiz.com)
+- 💼 [linkedin.com/in/nickeortiz](https://linkedin.com/in/nickeortiz)
 
----
+<p align="center"><img src="assets/wave-3.svg" alt="" width="100%"></p>
 
-Outside of work, I enjoy hardware tinkering, audio engineering,
-and spending time with my family.
+<sub>🔧 Off the clock: hardware tinkering, 🎚️ audio engineering, and 🏡 time with my family.</sub>
